@@ -1,0 +1,26 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kayanhind.shop",
+      "sha256_cert_fingerprints": ["8C:83:B8:21:40:4A:F8:2B:3D:05:5D:8E:8C:09:FA:D3:ED:C9:79:23:E1:7F:B2:C1:F8:DB:BD:AF:DF:3E:2D:58"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kayanhind.admin",
+      "sha256_cert_fingerprints": ["8C:83:B8:21:40:4A:F8:2B:3D:05:5D:8E:8C:09:FA:D3:ED:C9:79:23:E1:7F:B2:C1:F8:DB:BD:AF:DF:3E:2D:58"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kayanhind.driver",
+      "sha256_cert_fingerprints": ["8C:83:B8:21:40:4A:F8:2B:3D:05:5D:8E:8C:09:FA:D3:ED:C9:79:23:E1:7F:B2:C1:F8:DB:BD:AF:DF:3E:2D:58"]
+    }
+  }
+]
